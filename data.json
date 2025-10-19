@@ -1,0 +1,22 @@
+[
+  {
+    "material": "Marble",
+    "price": "50"
+  },
+  {
+    "material": "Granite",
+    "price": "70"
+  },
+  {
+    "material": "Ceramic",
+    "price": "25"
+  },
+  {
+    "material": "Porcelain",
+    "price": "35"
+  },
+  {
+    "material": "Natural Stone",
+    "price": "80"
+  }
+]
